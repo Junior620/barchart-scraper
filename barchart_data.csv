@@ -1,0 +1,5 @@
+timestamp,symbol,open,close,low,high
+2025-10-31 23:42:21,CCZ25,,"6,561","6,561","6,561"
+2025-10-31 23:57:21,CCZ25,,"6,561","6,561","6,561"
+2025-11-01 00:17:04,CCZ25,,[[ item.lastPrice ]],[[ rowChartData.lowPriceFormatted ]],[[ rowChartData.highPriceFormatted ]]
+2025-11-01 00:35:37,CCZ25,,6151s,6102,6358
